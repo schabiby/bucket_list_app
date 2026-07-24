@@ -23,8 +23,8 @@
         
         <form method="POST" action="{{ url_for('login') }}">
             <div class="form-group">
-                <label for="username">Username</label>
-                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
             </div>
             <div class="form-group">
                 <label for="password">Password</label>
@@ -33,9 +33,13 @@
             <button type="submit" class="btn-primary">Sign In</button>
         </form>
         
-        <div style="margin-top: 20px; text-align: center; font-size: 0.9em; color: #8D8179;">
-            <p>Demo Users:</p>
-            <p>alice / alice123 • bob / bob123 • charlie / charlie123</p>
+        <div class="auth-links">
+            <p>
+                <a href="{{ url_for('forgot_password') }}">Forgot password?</a>
+            </p>
+            <p>
+                Don't have an account? <a href="{{ url_for('signup') }}">Sign up</a>
+            </p>
         </div>
     </div>
 </body>

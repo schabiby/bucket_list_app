@@ -393,3 +393,47 @@ body {
         width: 100%;
     }
 }
+
+/* Authentication Links */
+.auth-links {
+    margin-top: 20px;
+    text-align: center;
+    border-top: 1px solid #D8D2CF;
+    padding-top: 20px;
+}
+
+.auth-links p {
+    margin: 10px 0;
+    color: #8D8179;
+}
+
+.auth-links a {
+    color: #4E5E07;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.auth-links a:hover {
+    color: #E19D29;
+    text-decoration: underline;
+}
+
+/* Small text for form hints */
+.form-group small {
+    font-size: 0.85em;
+    color: #8D8179;
+}
+
+/* Flash message improvements */
+.flash.info {
+    background: #e3f2fd;
+    color: #0d47a1;
+    border-left: 4px solid #0d47a1;
+}
+
+.flash.warning {
+    background: #fff3e0;
+    color: #e65100;
+    border-left: 4px solid #e65100;
+}
