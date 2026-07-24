@@ -1,0 +1,395 @@
+/* Color Palette: #2E3604, #4E5E07, #E19D29, #D8D2CF, #8D8179 */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #D8D2CF;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Login Page Styles */
+.login-container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(46, 54, 4, 0.3);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-container h1 {
+    color: #2E3604;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.login-container .subtitle {
+    color: #8D8179;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 0.9em;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #2E3604;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #D8D2CF;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #E19D29;
+    box-shadow: 0 0 0 3px rgba(225, 157, 41, 0.2);
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #4E5E07;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #2E3604;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(46, 54, 4, 0.3);
+}
+
+.flash-messages {
+    margin-bottom: 20px;
+}
+
+.flash {
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.flash.error {
+    background: #ffebee;
+    color: #c62828;
+    border-left: 4px solid #c62828;
+}
+
+.flash.success {
+    background: #e8f5e9;
+    color: #2E7D32;
+    border-left: 4px solid #2E7D32;
+}
+
+/* Main App Styles */
+.app-container {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(46, 54, 4, 0.3);
+    width: 100%;
+    max-width: 800px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #D8D2CF;
+}
+
+.app-header h1 {
+    color: #2E3604;
+    font-size: 2em;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-info span {
+    color: #8D8179;
+    font-weight: 500;
+}
+
+.btn-logout {
+    background: #8D8179;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+    background: #2E3604;
+    transform: scale(1.05);
+}
+
+/* Add Item Form */
+.add-item-form {
+    background: #f8f7f6;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.add-item-form input,
+.add-item-form textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #D8D2CF;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.add-item-form input:focus,
+.add-item-form textarea:focus {
+    outline: none;
+    border-color: #E19D29;
+    box-shadow: 0 0 0 3px rgba(225, 157, 41, 0.2);
+}
+
+.add-item-form textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.form-row input {
+    flex: 1;
+}
+
+.btn-add {
+    padding: 10px 30px;
+    background: #E19D29;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.btn-add:hover {
+    background: #c4871f;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(225, 157, 41, 0.3);
+}
+
+/* Bucket List Items */
+.bucket-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.bucket-item {
+    background: #f8f7f6;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 5px solid #4E5E07;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.bucket-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.bucket-item.completed {
+    border-left-color: #E19D29;
+    opacity: 0.8;
+}
+
+.bucket-item.completed .item-title {
+    text-decoration: line-through;
+    color: #8D8179;
+}
+
+.item-content {
+    flex: 1;
+}
+
+.item-title {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #2E3604;
+    margin-bottom: 5px;
+}
+
+.item-description {
+    color: #8D8179;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.item-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 0.8em;
+    color: #8D8179;
+}
+
+.item-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.btn-complete,
+.btn-delete,
+.btn-edit {
+    padding: 6px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 13px;
+}
+
+.btn-complete {
+    background: #4E5E07;
+    color: white;
+}
+
+.btn-complete:hover {
+    background: #2E3604;
+    transform: scale(1.05);
+}
+
+.btn-complete.completed {
+    background: #E19D29;
+}
+
+.btn-delete {
+    background: #8D8179;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #c62828;
+    transform: scale(1.05);
+}
+
+.btn-edit {
+    background: #D8D2CF;
+    color: #2E3604;
+}
+
+.btn-edit:hover {
+    background: #c5bfbb;
+    transform: scale(1.05);
+}
+
+.edit-form {
+    display: none;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #D8D2CF;
+}
+
+.edit-form input,
+.edit-form textarea {
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    border: 2px solid #D8D2CF;
+    border-radius: 6px;
+}
+
+.edit-form .form-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-save {
+    background: #4E5E07;
+    color: white;
+    padding: 6px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-cancel {
+    background: #D8D2CF;
+    color: #2E3604;
+    padding: 6px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .app-container {
+        padding: 15px;
+    }
+    
+    .app-header {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+    
+    .bucket-item {
+        flex-direction: column;
+    }
+    
+    .item-actions {
+        width: 100%;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+    
+    .btn-add {
+        width: 100%;
+    }
+}
